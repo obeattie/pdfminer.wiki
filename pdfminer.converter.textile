@@ -4,7 +4,7 @@ h2. @class converter.TagExtractor(PDFDevice)@
 
 A converter for outputting as a "Tagged PDF". From docs/index.html:
 
-bq.  tagged PDF has its own contents annotated with HTML-like tags. pdf2txt tries to extract its content streams rather than inferring its text locations. Tags used here are defined in the PDF specification (See §10.7 "Tagged PDF").
+bq. A tagged PDF has its own contents annotated with HTML-like tags. pdf2txt tries to extract its content streams rather than inferring its text locations. Tags used here are defined in the PDF specification (See §10.7 "Tagged PDF").
 
 h3. @function __init__(rsrc, outfp, codec='utf-8')@
 
