@@ -4,6 +4,6 @@ Please note that the Wiki is still a definite work in progress. As I learn more 
 
 h2. Module-level documentation
 
-* [[pdfminer.pdfinterp]]: Contains objects for interpreting a PDF document.
 * [[pdfminer.converter]]: Contains objects for dealing with conversion of a PDF to a target format.
+* [[pdfminer.pdfinterp]]: Contains objects for interpreting a PDF document.
 * [[pdfminer.pdfdevice]]
