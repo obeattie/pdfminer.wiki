@@ -1,4 +1,4 @@
-h2. @class pdfdevice.PDFDevice@
+h2. @class PDFDevice@
 
 No clue what this actually does just yet, other than it appears to be involved heavily in processing the PDF (judging by the fact that it includes functions like @begin_page@, @begin_tag@, etc.)
 
