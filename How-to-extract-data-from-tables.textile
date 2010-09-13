@@ -5,7 +5,7 @@ First we need to understand the structure of pdfminer. The module is split among
 p=. !http://pdfminerr.googlecode.com/svn-history/r214/trunk/pdfminer/docs/objrel.png!
 
 By using the function *pdfminer.pdfinterp.process_pdf*, we forget about PDFParser, PDFDocument and PDFInterpreter, and care only about PDFResourceManager and PDFDevice (rant: why can't this function also wrap the resource manager!?!?!). The *key* modules will be PDFDevice and Layout. 
- * PDFDevice: Contains the classes that will_ DO STUFF_ with the PDF after it has been interpreted. For instance, you could implement your own version of Adobe Reader (draw text and figures to the screen), or just dump all the text into a TXT file, etc. We want to extend this module to be able to manage tables.
+ * PDFDevice: Contains the classes that will _DO STUFF_ with the PDF after it has been interpreted. For instance, you could implement your own version of Adobe Reader (draw text and figures to the screen), or just dump all the text into a TXT file, etc. We want to extend this module to be able to manage tables.
  * Layout: It tries to make sense out of the PDF, to infer a structure by grouping letters that are close from each other. We want to extend this module to be able to properly detect tables (and rows, columns, headers and titles).
 
 h1. Warmup: Extract all text from the first two pages
