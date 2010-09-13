@@ -2,7 +2,7 @@ Contains objects for dealing with conversion of a PDF to a target format.
 
 h2. @class converter.TagExtractor(PDFDevice)@
 
-A converter for outputting as a "Tagged PDF". From docs/index.html:
+Produces "Tagged PDF" output. From docs/index.html:
 
 bq. A tagged PDF has its own contents annotated with HTML-like tags […] tries to extract its content streams rather than inferring its text locations. Tags used here are defined in the "PDF specification":http://www.adobe.com/devnet/pdf/pdf_reference.html (See §10.7 "Tagged PDF").
 
@@ -14,7 +14,7 @@ h3. @function __init__(rsrc, outfp, codec='utf-8')@
 
 h2. @class converter.TextConverter(PDFConverter < PDFPageAggregator < PDFTextDevice < PDFDevice)@
 
-A converter for outputting plain text from the PDF.
+Produces plain-text output.
 
 h3. @function __init__(rsrc, outfp, codec='utf-8', pageno=1, laparams=None, showpageno=False)@
 
