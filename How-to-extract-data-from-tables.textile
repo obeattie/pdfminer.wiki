@@ -1,0 +1,1 @@
+In this wiki I will document how to detect tablets and extract information from them. I'm writing this on the go, as I try to figure it out. By the way, my case study is a scanned PDF with OCR.
