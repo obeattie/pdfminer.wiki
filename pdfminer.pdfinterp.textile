@@ -2,9 +2,9 @@ Contains objects for interpreting a PDF document.
 
 h2. @function process_pdf(rsrc, device, fp, pagenos=None, maxpages=0, password='')@
 
-A helper function, abstracting away the need to interact directly with @PDFDocument@, @PDFParser@, and @ PDFPageInterpreter@.
+A helper function, abstracting away the need to interact directly with @PDFDocument@, @PDFParser@, and @PDFPageInterpreter@.
 
-@rsrc@ should be a @pdfinterp.PDFResourceManager@ instance
+@rsrc@ should be a @PDFResourceManager@ instance
 @device@ should be an instance of @pdfdevice.PDFDevice@ (or a subclass like @converter.TagExtractor@)
 @fp@ should be a @file@ instance of the input PDF
 @pagenos@ should be an iterable containing zero-indexed page numbers to be processed
