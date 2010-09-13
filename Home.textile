@@ -7,3 +7,7 @@ h2. Module-level documentation
 * [[pdfminer.converter]]: Contains objects for dealing with conversion of a PDF to a target format.
 * [[pdfminer.pdfinterp]]: Contains objects for interpreting a PDF document.
 * [[pdfminer.pdfdevice]]
+
+h2. "Other" documentation
+
+* [[Tools]]: Documentation for tools in the @tools/@ directory.
