@@ -4,7 +4,7 @@ Encapsulates "layout parameters", used to determine the layout of the PDF in con
 
 h3. @function __init__(direction=None, line_overlap=0.5, char_margin=1.0, line_margin=0.5, word_margin=0.1)@
 
-@direction@ looks like it should be a string, where @'V'@ denotes vertical text direction, and anything else denotes horizontal text direction (not sure how LTR text is handled, if at all).
+@direction@ looks like it should be a string, where @'V'@ denotes vertical text direction, and anything else denotes horizontal (LTR) text direction. It looks as if right-to-left text is not supported at all.
 
 _Note: the numerical values for @line_overlap@, @char_margin@, @line_margin@ and @word_margin@ are not specified as an actual length, but as a proportion of the length to the size of each character in question._
 
