@@ -1,1 +1,9 @@
-Welcome to the pdfminer wiki!
+This wiki is an attempt at documenting the as yet undocumented API of PDFInterpreter. Beyond what is in docs/index.html, there appears to be no solid API documentation. As a new developer (like me), this is definitely frustrating when your use-case is outside the scope of what can be achieved with the use of the tools in the scripts directory alone.
+
+Please note that the Wiki is still a definite work in progress. As I learn more about the library, I will document its components to the best of my ability as I go. Also note that I don't guarantee that what I'm saying is accurate; it's what I make of it from reading the code. If you know that what I've written on a particular topic is totally (or even slightly) off-base, then feel free to let me know, so I can correct it.
+
+h2. Module-level documentation
+
+* [[pdfminer.pdfinterp]]
+* [[pdfminer.converter]]
+* [[pdfminer.pdfdevice]]
