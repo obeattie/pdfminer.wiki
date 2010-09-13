@@ -4,9 +4,9 @@ First we need to understand the structure of pdfminer. The module is split among
 
 p=. !http://pdfminerr.googlecode.com/svn-history/r214/trunk/pdfminer/docs/objrel.png!
 
-By using the function *pdfminer.pdfinterp.process_pdf*, we forget about PDFParser, PDFDocument and PDFInterpreter, and care only about PDFResourceManager and PDFDevice (rant: why can't this function also wrap the resource manager!?!?!). The *key* modules will be PDFDevice and Layout. 
+By using the function *pdfminer.pdfinterp.process_pdf*, we forget about PDFParser, PDFDocument and PDFInterpreter, and care only about PDFResourceManager and PDFDevice (rant: why can't this function also wrap the resource manager!?!?!). Now, the *key* modules should be PDFDevice and Layout. 
  * PDFDevice: Contains the classes that will _DO STUFF_ with the PDF after it has been interpreted. For instance, you could implement your own version of Adobe Reader (draw text and figures to the screen), or just dump all the text into a TXT file, etc. We want to extend this module to be able to manage tables.
- * Layout: It tries to make sense out of the PDF, to infer a structure by grouping letters that are close from each other. We want to extend this module to be able to properly detect tables (and rows, columns, headers and titles).
+ * Layout: It tries to make sense out of the PDF, to infer a structure by grouping letters that are close from each other. We would like to extend this module to be able to properly detect tables (and rows, columns, headers and titles). However, the code is quite intricate so we may are better off staying away from it.
 
 h1. Warmup: Extract all text from the first two pages
 
@@ -54,3 +54,10 @@ Voilà! It works...
 h1. Miscellanea
 
 We see CTM everywhere.. it's the "current transformation matrix", a 2x3 matrix where the 2x2 leftmost side is a "Transformation matrix" and the 2x1 rightmost side is a translation across the xy plane.
+
+
+For text, we care about the render_string(self, textstate, seq) method of device. Textstate is an object with details about the text and seq is the text itself. We can use this to:
+ * Get the true fontsize: textstate.fontsize * textstate.scaling
+ * Get the location of the text (we also need to adjust for text written before it): textstate.matrix[-2:] gives a (x,y) based coordinate
+ * Space between characters: textstate.charspace
+ * Space between words: textstate.wordspace
