@@ -49,3 +49,7 @@ outfp.close()
 </pre>
 
 Voilà! It works...
+
+
+
+We see CTM everywhere.. it's the "current transformation matrix", a 2x3 matrix where the 2x2 leftmost side is a "Transformation matrix" and the 2x1 rightmost side is a translation across the xy plane.
