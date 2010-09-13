@@ -1,4 +1,4 @@
-@pdfinterp@ == "PDF interpreter".
+Contains objects for interpreting a PDF document.
 
 h2. @function pdfinterp.process_pdf(rsrc, device, fp, pagenos=None, maxpages=0, password='')@
 
