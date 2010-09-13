@@ -10,8 +10,9 @@ By using the function *pdfminer.pdfinterp.process_pdf*, we forget about PDFParse
 
 h1. Warmup: Extract all text from the first two pages
 
+We can do this with very little code:
+
 <pre>
-<code>
 from pdfminer.pdfinterp import PDFResourceManager, process_pdf
 from pdfminer.converter import TextConverter
 
@@ -24,5 +25,27 @@ process_pdf(rsrc, device, fp, maxpages=2)
 
 fp.close()
 outfp.close()
-</code>
 </pre>
+
+h3{color:red}. What went wrong?
+
+There is a bug in TextConverter (actually in pdfminer.converter.PDFPageAggregator.<notextile>__init__</notextile>), which forgets to set the default layout parameters, in case they were not provided. To bypass this bug, let's tweak our script by passing the default layout to TextConverter.
+
+<pre>
+from pdfminer.pdfinterp import PDFResourceManager, process_pdf
+from pdfminer.converter import TextConverter
+from pdfminer.layout import LAParams                            # ++
+
+fp = open('Example.pdf', 'wb')
+outfp = open('Example.txt', 'wb')
+rsrc = PDFResourceManager()
+laparams = LAParams()                                           # ++
+device =TextConverter(rsrc, outfp, laparams=laparams)           # ++
+
+process_pdf(rsrc, device, fp, maxpages=2)
+
+fp.close()
+outfp.close()
+</pre>
+
+Voilà! It works...
