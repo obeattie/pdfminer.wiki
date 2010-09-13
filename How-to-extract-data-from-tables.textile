@@ -1,1 +1,7 @@
 In this wiki I will document how to detect tablets and extract information from them. I'm writing this on the go, as I try to figure it out. By the way, my case study is a scanned PDF with OCR.
+
+First we need to understand the structure of pdfminer. The module is split amongst several classes, as seen here:
+
+!http://pdfminerr.googlecode.com/svn-history/r214/trunk/pdfminer/docs/objrel.png!
+
+By using the function *pdfminer.pdfinterp.process_pdf*, we forget about PDFParser, PDFDocument or PDFInterpreter, and care only about PDFResourceManager and PDFDevice (rant: why can't this function also wrap the resource manager!?!?!).
