@@ -1,6 +1,6 @@
 Contains objects for interpreting a PDF document.
 
-h2. @function pdfinterp.process_pdf(rsrc, device, fp, pagenos=None, maxpages=0, password='')@
+h2. @function process_pdf(rsrc, device, fp, pagenos=None, maxpages=0, password='')@
 
 A helper function, abstracting away the need to interact directly with @PDFDocument@, @PDFParser@, and @ PDFPageInterpreter@.
 
@@ -11,6 +11,6 @@ A helper function, abstracting away the need to interact directly with @PDFDocum
 @maxpages@ specifies the maximum number of pages to be processed (all pages are processed if unspecified)
 @password@ should be a string of the password with which the PDF is protected (if required)
 
-h2. @class pdfinterp.PDFResourceManager@
+h2. @class PDFResourceManager@
 
 Facilitates reuse of shares resources such as fonts and images, so that large objects are not allocated more than once.
