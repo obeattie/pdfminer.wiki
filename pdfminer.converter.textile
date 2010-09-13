@@ -24,5 +24,5 @@ h3. @function __init__(rsrc, outfp, codec='utf-8', pageno=1, laparams=None, show
 @outfp@ looks like it needs to be a file-like object where processed data is written to
 @codec@ is obviously which character encoding should be used for decoding
 @pagenos@ should be an iterable containing zero-indexed page numbers to be processed
-@laparams@ "layout parameters"?
+@laparams@ should be a @layout.LAParams@ instance, specifying custom layout parameters if necessary (if unspecified, [[default values|pdfminer.layout]] will be used).
 @showpageno@ Boolean for controlling whether page numbers will be output
