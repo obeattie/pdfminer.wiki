@@ -16,7 +16,7 @@ We can do this with very little code:
 from pdfminer.pdfinterp import PDFResourceManager, process_pdf
 from pdfminer.converter import TextConverter
 
-fp = open('Example.pdf', 'wb')
+fp = open('Example.pdf', 'rb')
 outfp = open('Example.txt', 'wb')
 rsrc = PDFResourceManager()
 device =TextConverter(rsrc, outfp)
@@ -36,7 +36,7 @@ from pdfminer.pdfinterp import PDFResourceManager, process_pdf
 from pdfminer.converter import TextConverter
 from pdfminer.layout import LAParams                            # ++
 
-fp = open('Example.pdf', 'wb')
+fp = open('Example.pdf', 'rb')
 outfp = open('Example.txt', 'wb')
 rsrc = PDFResourceManager()
 laparams = LAParams()                                           # ++
