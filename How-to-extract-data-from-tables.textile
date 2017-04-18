@@ -12,7 +12,7 @@ h1. Warmup: Extract all text from the first two pages
 
 We can do this with very little code:
 
-<pre>
+```py
 from pdfminer.pdfinterp import PDFResourceManager, process_pdf
 from pdfminer.converter import TextConverter
 
@@ -25,13 +25,13 @@ process_pdf(rsrc, device, fp, maxpages=2)
 
 fp.close()
 outfp.close()
-</pre>
+```
 
 h3{color:red}. What went wrong?
 
 There is a bug in TextConverter (actually in pdfminer.converter.PDFPageAggregator.<notextile>__init__</notextile>), which forgets to set the default layout parameters, in case they were not provided. To bypass this bug, let's tweak our script by passing the default layout to TextConverter.
 
-<pre>
+```py
 from pdfminer.pdfinterp import PDFResourceManager, process_pdf
 from pdfminer.converter import TextConverter
 from pdfminer.layout import LAParams                            # ++
@@ -46,7 +46,7 @@ process_pdf(rsrc, device, fp, maxpages=2)
 
 fp.close()
 outfp.close()
-</pre>
+```
 
 Voilà! It works...
 
