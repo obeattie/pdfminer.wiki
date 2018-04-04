@@ -1,6 +1,6 @@
 **# PDFMINER**
 ### How Converte Pdf to Text and save on file 
-* This is a minimal example how convert pdf to text:
+### Code:
 `	    def convert_pdf_to_txt(path):`
 		`rsrcmgr = PDFResourceManager()`
 		`retstr = StringIO()`
