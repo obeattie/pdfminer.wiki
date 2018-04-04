@@ -24,7 +24,7 @@
 		`retstr.close()`
 		`return text`
 
-if do you would like write o save this text on file.txt only add this before return text:
+### if do you would like write o save this text on file.txt only add this before return text:
 `    text_file = open("path/to/filName.txt", "w")`
     `text = re.sub("\s\s+", " ", text)`
     `text_file.write("%s" % text)`
